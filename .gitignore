@@ -5,7 +5,6 @@ env/
 
 # Build artifacts
 build/
-dist/
 
 # Python cache
 __pycache__/
