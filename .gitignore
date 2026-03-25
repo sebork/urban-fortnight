@@ -6,7 +6,6 @@ env/
 # Build artifacts
 build/
 dist/
-*.spec  # Jeśli nie chcesz commitować .spec, ale zwykle warto
 
 # Python cache
 __pycache__/
